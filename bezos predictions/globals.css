@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased selection:bg-indigo-500/30 selection:text-indigo-200;
+  }
+}
+
+.glass-card {
+  @apply backdrop-blur-xl bg-white/80 dark:bg-slate-900/60 border border-slate-200/80 dark:border-white/10 shadow-xl;
+}
+
+.glass-input {
+  @apply backdrop-blur-md bg-white/90 dark:bg-slate-950/70 border border-slate-300 dark:border-slate-800 focus:border-indigo-500 dark:focus:border-indigo-400 focus:ring-2 focus:ring-indigo-500/20 outline-none transition-all;
+}
